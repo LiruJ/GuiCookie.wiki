@@ -30,3 +30,23 @@ A node called "Fonts" can be added to the resources node. Each font added under 
 &nbsp;&nbsp;&nbsp;&nbsp;`<ButtonFont URI="Gui\\ButtonFont"/>`\
 &nbsp;&nbsp;`</Fonts>`\
 `</Resources>`
+
+### Images
+A node called "Images" can be added to the resources node. Images are the most complex resource type to add, but are also the most powerful. Each image added under this node will have its node name used as its name, and its "URI" attribute will describe the location of the image file relative to the content folder (without the file extension) much the same as a font. This image node can also have a "Tilemap" attribute, which takes a comma-separated Point value describing how many tiles wide and tall the image is.
+
+If an image has the Tilemap attribute, any images added as a child node will automatically use this information. The first child image will automatically use the tile at 0, 0, this tile position will be incremented along the x axis, then the y axis, for each successive child. The tile position can also be set with the "Tile" attribute of a child image node, with the next child image incrementing the tile position from there. If a specific area is required, rather than a tile position, the "Bounds" attribute can be added to the child image node instead, taking a comma-separated rectangle (x, y, width, height).
+
+In this example, a 200x200 image is used with a tilemap size of 4x4 (50x50 for each tile). Five child images are defined using tiles, and one child is defined with bounds. The tiles use the positions {0, 0}, {1, 0}, {3, 0}, {0, 1}, and {1, 1} respectively.
+
+`<Resources>`\
+&nbsp;&nbsp;`<Images>`\
+&nbsp;&nbsp;&nbsp;&nbsp;`<MainMenu URI="Gui\\MainMenu" Tilemap="4, 4">`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<Pane/>`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<Button/>`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<ButtonPressed Tile="3, 0"/>`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<Inlay/>`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<List/>`\
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`<Slider Bounds="0, 25, 25, 25"/>`\
+&nbsp;&nbsp;&nbsp;&nbsp;`<MainMenu/>`\
+&nbsp;&nbsp;`</Images>`\
+`</Resources>`
