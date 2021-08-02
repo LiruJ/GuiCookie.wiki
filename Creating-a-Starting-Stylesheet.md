@@ -12,7 +12,7 @@ A node called "Colours" can be added to the resources node. Each colour added un
 &nbsp;&nbsp;`<Colours>`\
 &nbsp;&nbsp;&nbsp;&nbsp;`<HexColour Colour="#BABCDF"/>`\
 &nbsp;&nbsp;&nbsp;&nbsp;`<RGBColour Colour="*255, 0, 126"/>`\
-&nbsp;&nbsp;&nbsp;&nbsp;`<MonogameColour Colour="CornflowerBlue"/>`\
+&nbsp;&nbsp;&nbsp;&nbsp;`<MonoGameColour Colour="CornflowerBlue"/>`\
 &nbsp;&nbsp;`</Colours>`\
 `</Resources>`
 
