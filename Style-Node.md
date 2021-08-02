@@ -3,12 +3,10 @@ A style node exists within the Style Sheet and holds a collection of Style Attri
 
 Any node added to the style node which has no children is loaded as a Style Attribute, whereas any child nodes with children are loaded as Style Variants. Style Variant nodes then have Style Attribute nodes as children to define the style of the variant.
 
+A style node may use the "Base" attribute to define a base style to modify. For example; if the style "Pane" has been set up to act as a pane style, having the Base="Pane" attribute on the Button style will cause the Button style to copy Pane's data and any data within the Button style simply overwrites.
+
 ## Variants
-By default, there are 4 variants:
-* Default. This is the default variant of the style, using the attributes loaded from child nodes with no children.
-* Hovered. This is the variant used when the element has a Mouse Handler component and the user hovers over the element.
-* Clicked. This is the variant used when the element has a Mouse Handler component and the user clicks the element.
-* Disabled. This is the variant used when the element's Enabled property is false.
+See [List of Style Variants](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant#list-of-default-style-variants).
 
 ## Attributes
 See [List of Style Attributes](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute#list-of-default-style-attributes).
