@@ -16,9 +16,9 @@
     * Data Attributes
         * [Point](https://github.com/LiruJ/GuiCookie/wiki/Point)
         * [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
-        * Relative
-        * Anchor
-        * Sides
-        * Bounds
+        * [Relative](https://github.com/LiruJ/GuiCookie/wiki/Relative)
+        * [Anchor](https://github.com/LiruJ/GuiCookie/wiki/Anchor)
+        * [Sides](https://github.com/LiruJ/GuiCookie/wiki/Sides)
+        * [Bounds](https://github.com/LiruJ/GuiCookie/wiki/Bounds)
         * [Colour](https://github.com/LiruJ/GuiCookie/wiki/Colour)
         * [NineSlice](https://github.com/LiruJ/GuiCookie/wiki/NineSlice)
