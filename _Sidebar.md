@@ -8,5 +8,8 @@
     * Style
         * [Style Node](https://github.com/LiruJ/GuiCookie/wiki/Style-Node)
         * [Style Attribute](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute)
+            * SliceFrame
+            * Font
+            * Content
         * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
     * Layout
