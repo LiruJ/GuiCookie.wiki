@@ -11,6 +11,8 @@ Starting the string with the `*` character reads the string as an RGB colour wit
 
 ## Hex
 ```xml
+<Node Colour="#f2a"/>
+<Node Colour="#f2a5"/>
 <Node Colour="#ffccff"/>
 <Node Colour="#ffccff77"/>
 ```
