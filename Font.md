@@ -34,7 +34,7 @@ See [Space](https://github.com/LiruJ/GuiCookie/wiki/Space).
 
 ## TextPivot
 ```xml
-<Font TextAnchor="50%, 0%"/>
+<Font TextPivot="50%, 0%"/>
 ```
 The relative position of the text that is treated as the origin. For example; 50%, 0% will mean that the bottom centre of the text is drawn at the origin of the text element's parent.
 
