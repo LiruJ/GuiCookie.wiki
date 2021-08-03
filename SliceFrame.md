@@ -42,4 +42,4 @@ If this is true, then the element's frame will only be drawn on creation and cac
 ```
 Defines a drop shadow with an offset from the element's position and a colour.
 
-See [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
+See [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2).
