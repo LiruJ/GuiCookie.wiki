@@ -17,7 +17,7 @@
         * [Point](https://github.com/LiruJ/GuiCookie/wiki/Point)
         * [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
         * [Relative](https://github.com/LiruJ/GuiCookie/wiki/Relative)
-        * [Anchor](https://github.com/LiruJ/GuiCookie/wiki/Anchor)
+        * [Space](https://github.com/LiruJ/GuiCookie/wiki/Space)
         * [Sides](https://github.com/LiruJ/GuiCookie/wiki/Sides)
         * [Bounds](https://github.com/LiruJ/GuiCookie/wiki/Bounds)
         * [Colour](https://github.com/LiruJ/GuiCookie/wiki/Colour)
