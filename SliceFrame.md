@@ -14,6 +14,8 @@ If no image is provided, a solid colour will be used instead. This colour can be
 ```xml
 <SliceFrame NineSlice="Thirds"/>
 ```
+Determines how the image is sliced when drawn.
+
 See [NineSlice](https://github.com/LiruJ/GuiCookie/wiki/NineSlice).
 
 ## Colour
