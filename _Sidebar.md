@@ -5,12 +5,13 @@
     * Creating a Starting Layout Sheet
     * Running in MonoGame
 * XML Overview
+    * [Resources](https://github.com/LiruJ/GuiCookie/wiki/Resources)
     * Style
         * [Style Node](https://github.com/LiruJ/GuiCookie/wiki/Style-Node)
         * [Style Attribute](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute)
             * [SliceFrame](https://github.com/LiruJ/GuiCookie/wiki/SliceFrame)
-            * Font
-            * Content
+            * [Font](https://github.com/LiruJ/GuiCookie/wiki/Font)
+            * [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
         * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
     * Layout
     * Data Attributes
