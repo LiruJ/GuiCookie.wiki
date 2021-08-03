@@ -20,5 +20,5 @@
         * Anchor
         * Sides
         * Bounds
-        * Colour
-        * NineSlice
+        * [Colour](https://github.com/LiruJ/GuiCookie/wiki/Colour)
+        * [NineSlice](https://github.com/LiruJ/GuiCookie/wiki/NineSlice)
