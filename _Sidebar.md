@@ -14,6 +14,8 @@
             * [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
         * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
     * Layout
+    * Templates
+    * Components
     * Data Attributes
         * [Point](https://github.com/LiruJ/GuiCookie/wiki/Point)
         * [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
