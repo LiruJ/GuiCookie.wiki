@@ -4,7 +4,7 @@ A space defines a size or position that can be either relative or absolute on ei
 # Creation
 ```xml
 <Node Space="12%"/>
-<Node Space="15%, 13"/>
+<Node Space="14.2%, 13"/>
 <Node Space="15.75"/>
 <Node Space="15.75, 13"/>
 ```
