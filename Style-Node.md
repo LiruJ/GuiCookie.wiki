@@ -1,4 +1,4 @@
-## Overview
+# Overview
 A style node exists within the Style Sheet and holds a collection of Style Attributes and Style Variants.
 
 Any node added to the style node which has no children is loaded as a Style Attribute, whereas any child nodes with children are loaded as Style Variants. Style Variant nodes then have Style Attribute nodes as children to define the style of the variant.
@@ -26,8 +26,8 @@ Is equivalent to
 </Button>
 ```
 
-## Variants
+# Variants
 See [List of Style Variants](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant#list-of-default-style-variants).
 
-## Attributes
+# Attributes
 See [List of Style Attributes](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute#list-of-default-style-attributes).
