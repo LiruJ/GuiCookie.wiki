@@ -13,3 +13,12 @@
             * Content
         * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
     * Layout
+    * Data Attributes
+        * Point
+        * Vector2
+        * Relative
+        * Anchor
+        * Sides
+        * Bounds
+        * Colour
+        * NineSlice
