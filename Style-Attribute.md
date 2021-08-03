@@ -8,5 +8,5 @@ Every style attribute has an optional Name parameter which allows for multiple o
 ```
 # List of Default Style Attributes
 * [SliceFrame](https://github.com/LiruJ/GuiCookie/wiki/SliceFrame)
-* Font
-* Content
+* [Font](https://github.com/LiruJ/GuiCookie/wiki/Font)
+* [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
