@@ -16,10 +16,16 @@ Starting the string with the `*` character reads the string as an RGB colour wit
 ```
 Starting the string with the `#` character reads the string as a hex colour with an optional alpha.
 
+## Reference
+```xml
+<Node Colour="$PlayButton"/>
+```
+Starting the string with the `$` character attempts to find the colour resource with that name. This can be used to define a single colour scheme in a single place, which is then referenced by every style.
+
 ## MonoGame
 ```xml
 <Node Colour="CornflowerBlue"/>
 <Node Colour="LawnGreen"/>
 <Node Colour="darkorange"/>
 ```
-If the string does not start with a `*` or `#` character, GuiCookie will attempt to read it as a [MonoGame colour](http://www.foszor.com/blog/xna-color-chart/), not case sensitive. 
+If the string does not start with a `*`, `#`, or `$` character, GuiCookie will attempt to read it as a [MonoGame colour](http://www.foszor.com/blog/xna-color-chart/), not case sensitive.
