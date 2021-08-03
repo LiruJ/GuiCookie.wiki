@@ -15,7 +15,7 @@
     * Layout
     * Data Attributes
         * Point
-        * Vector2
+        * [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
         * Relative
         * Anchor
         * Sides
