@@ -21,3 +21,5 @@ See [NineSlice](https://github.com/LiruJ/GuiCookie/wiki/NineSlice).
 <SliceFrame Colour="#ccffcc"/>
 ```
 The colour applied to the image, or the colour of the solid block if no image is given.
+
+See [Colour](https://github.com/LiruJ/GuiCookie/wiki/Colour).
