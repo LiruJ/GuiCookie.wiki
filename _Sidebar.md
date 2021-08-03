@@ -14,8 +14,27 @@
             * [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
         * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
     * Layout
-    * Templates
+    * Controllers
+        * Button
+            * ImageButton
+            * TextButton
+        * TextBox
+        * ImageBox
+        * SliderBar
+        * SliderHandle
+        * ProgressBar
     * Components
+        * Frame
+        * TextBlock
+        * ImageBlock
+        * MouseHandler
+        * AspectRatioFitter
+        * CellLayout
+        * GridLayout
+        * DirectionalLayout
+        * Draggable
+        * DropTarget
+    * Templates
     * Data Attributes
         * [Point](https://github.com/LiruJ/GuiCookie/wiki/Point)
         * [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
