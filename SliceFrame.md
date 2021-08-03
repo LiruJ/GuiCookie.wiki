@@ -6,7 +6,7 @@ A SliceFrame attribute determines how a style's frame is drawn. This is done by 
 ```xml
 <SliceFrame Image="Button"/>
 ```
-Specifies the image to be used. Note that this is not a path, but instead refers to an image defined in the Resources node.
+Specifies the image to be used. Note that this is not a path, but instead refers to an image defined in the [Resources](https://github.com/LiruJ/GuiCookie/wiki/Resources#images) node.
 
 If no image is provided, a solid colour will be used instead. This colour can be changed with the Colour attribute.
 
