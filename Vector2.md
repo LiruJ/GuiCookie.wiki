@@ -1,5 +1,5 @@
 # Overview
-Vector2 attributes are parsed directly into a MonoGame Vector2.
+Vector2 attributes are parsed directly into MonoGame Vector2s.
 
 # Creation
 ```xml
