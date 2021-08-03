@@ -23,3 +23,23 @@ See [NineSlice](https://github.com/LiruJ/GuiCookie/wiki/NineSlice).
 The colour applied to the image, or the colour of the solid block if no image is given.
 
 See [Colour](https://github.com/LiruJ/GuiCookie/wiki/Colour).
+
+## Tint
+```xml
+<SliceFrame Tint="#aaa"/>
+```
+The colour multiplied with the main colour to produce a final colour. This can be used to darken or lighten the main colour of a style, for instance when a button is hovered over or clicked.
+
+## CacheTexture
+```xml
+<SliceFrame CacheTexture="true"/>
+```
+If this is true, then the element's frame will only be drawn on creation and cached for later, or redrawn if the element is resized. This can help with performance, especially with images that have very small parts that must be tiled many times. Defaults to true.
+
+## DropShadowOffset, DropShadowColour
+```xml
+<SliceFrame DropShadowOffset="5, 5" DropShadowColour="Black"/>
+```
+Defines a drop shadow with an offset from the element's position and a colour.
+
+See [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
