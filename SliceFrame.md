@@ -42,6 +42,8 @@ Allows for custom slices to be provided in the following order:
 
 Where each value is a number from 0 to 1, where 0 is the left/top and 1 is the right/bottom.
 
+[[/images/NineSlice.png|NineSlice slices]]
+
 ### Thirds
 Equal spacing between each section, where the image is split into 9 squares of the exact same size.
 
