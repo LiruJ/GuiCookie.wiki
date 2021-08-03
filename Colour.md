@@ -24,7 +24,7 @@ Starting the string with the `#` character reads the string as a hex colour with
 ```
 Starting the string with the `$` character attempts to find the colour resource with that name. This can be used to define a single colour scheme in a single place, which is then referenced by every style.
 
-See [Font Resource](https://github.com/LiruJ/GuiCookie/wiki/Resources#fonts).
+See [Colour Resource](https://github.com/LiruJ/GuiCookie/wiki/Resources#colours).
 
 ## MonoGame
 ```xml
