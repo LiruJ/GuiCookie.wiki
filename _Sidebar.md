@@ -35,7 +35,7 @@
         * Draggable
         * DropTarget
     * Template
-        * Partition
+        * [Partition](https://github.com/LiruJ/GuiCookie/wiki/Partition)
         * Pane
         * Square
         * Button
