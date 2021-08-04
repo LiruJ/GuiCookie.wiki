@@ -29,7 +29,6 @@
         * ImageBlock
         * MouseHandler
         * AspectRatioFitter
-        * CellLayout
         * GridLayout
         * DirectionalLayout
         * Draggable
