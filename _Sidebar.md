@@ -33,25 +33,7 @@
         * Draggable
         * DropTarget
     * [Template](https://github.com/LiruJ/GuiCookie/wiki/Template)
-        * [Partition](https://github.com/LiruJ/GuiCookie/wiki/Partition)
-        * Pane
-        * Square
-        * Button
-            * TextButton
-            * ImageButton
-        * TextBox
-        * TextLabel
-        * ImageBox
-        * ImageLabel
-        * LabelIcon
-        * SliderBar
-            * HorizontalSliderBar
-            * VerticalSliderBar
-        * SliderHandle
-        * ProgressBar
-        * ScrollPane
-        * Grid
-        * CellGrid
+        * [List of Default Templates](https://github.com/LiruJ/GuiCookie/wiki/Template#list-of-default-templates)
     * Data Attributes
         * [Point](https://github.com/LiruJ/GuiCookie/wiki/Point)
         * [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
