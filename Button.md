@@ -1,0 +1,15 @@
+# Overview
+The Button controller is the base class for elements that should act as a button.
+
+# Signals
+## LeftClicked
+A Signal that is invoked when the button is left clicked, forwarded from the button's [MouseHandler](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler) component.
+## RightClicked
+A Signal that is invoked when the button is right clicked, forwarded from the button's [MouseHandler](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler) component.
+
+# Functions
+## ConnectLeftClick(Action)
+Connects the given action to the LeftClicked signal.
+
+## ConnectRightClick(Action)
+Connects the given action to the RightClicked signal.
