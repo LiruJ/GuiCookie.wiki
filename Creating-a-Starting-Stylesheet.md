@@ -37,6 +37,8 @@ A node called "Images" can be added to the resources node. Images are the most c
 
 For this example, the image is 96x96 pixels large, split into a 2x2 tile grid. Don't forget to add the image file to the MonoGame content file.
 
+[[/images/DefaultImage.png|DefaultImage]]
+
 ```xml
 <Resources>
     <Images>
