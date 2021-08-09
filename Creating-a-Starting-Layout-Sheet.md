@@ -4,7 +4,7 @@ The layout sheet determines which elements go where and define the general struc
 Add a new XML file to the "Gui" folder from the stylesheet guide and call it "Layout.xml", ensure it is set to "Copy if newer". Add a new node called "Main".
 
 # Linking Styles
-Add a new attribute to the main node called "Styles", this will define the path of every stylesheet that this layout uses. For now, just have "Gui\\Style", referring to the stylesheet created in the previous section.
+Add a new attribute to the main node called "Styles", this will define the path of every stylesheet that this layout uses. For now, just have "Gui\\\\Style", referring to the stylesheet created in the previous section.
 
 Add a "DefaultStyle" attribute with a "Default" value, this means that any element without a specified style will fall back to the style called "Default".
 
