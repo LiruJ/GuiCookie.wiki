@@ -15,16 +15,8 @@
     * Layout
     * [Controller](https://github.com/LiruJ/GuiCookie/wiki/Controller)
         * [List of Default Controllers](https://github.com/LiruJ/GuiCookie/wiki/Controller#list-of-default-controllers)
-    * Component
-        * Frame
-        * TextBlock
-        * ImageBlock
-        * MouseHandler
-        * AspectRatioFitter
-        * GridLayout
-        * DirectionalLayout
-        * Draggable
-        * DropTarget
+    * [Component](https://github.com/LiruJ/GuiCookie/wiki/Component)
+        * [List of Default Components](https://github.com/LiruJ/GuiCookie/wiki/Component#list-of-default-components)
     * [Template](https://github.com/LiruJ/GuiCookie/wiki/Template)
         * [List of Default Templates](https://github.com/LiruJ/GuiCookie/wiki/Template#list-of-default-templates)
     * Data Attributes
