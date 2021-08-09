@@ -1,3 +1,4 @@
+# Overview
 GuiCookie handles element graphics through the use of a stylesheet. This document is an XML file outlining the resources used and how specifically to use them in order to draw each element.
 
 In Visual Studio, make a new folder in the Content folder, in this example the folder will be called "Gui". Within this folder, add a new XML file via Visual Studio's Add New Item menu, make sure it is set to "Copy if newer". In this example, the stylesheet will be called "Style.xml". Add a new node to this file called "Main".
