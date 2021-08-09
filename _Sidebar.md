@@ -32,7 +32,7 @@
         * DirectionalLayout
         * Draggable
         * DropTarget
-    * Template
+    * [Template](https://github.com/LiruJ/GuiCookie/wiki/Template)
         * [Partition](https://github.com/LiruJ/GuiCookie/wiki/Partition)
         * Pane
         * Square
