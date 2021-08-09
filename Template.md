@@ -3,8 +3,8 @@ A template allows for an element to be defined once and reused multiple times an
 
 # List of Default Templates
 * [Partition](https://github.com/LiruJ/GuiCookie/wiki/Partition)
-* Pane
-* Square
+* [Pane](https://github.com/LiruJ/GuiCookie/wiki/Pane)
+* [Square](https://github.com/LiruJ/GuiCookie/wiki/Square)
 * Button
     * TextButton
     * ImageButton
