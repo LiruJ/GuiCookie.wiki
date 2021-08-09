@@ -3,6 +3,10 @@
     * [Creating a Starting Stylesheet](https://github.com/LiruJ/GuiCookie/wiki/Creating-a-Starting-Stylesheet)
     * [Creating a Starting Layout Sheet](https://github.com/LiruJ/GuiCookie/wiki/Creating-a-Starting-Layout-Sheet)
     * [Running in MonoGame](https://github.com/LiruJ/GuiCookie/wiki/Running-In-MonoGame)
+* Advanced Guides
+    * Custom Templates
+    * Custom Controllers and Components
+    * Creating Elements at Runtime
 * [Resources](https://github.com/LiruJ/GuiCookie/wiki/Resources)
 * Style
     * [Style Node](https://github.com/LiruJ/GuiCookie/wiki/Style-Node)
@@ -12,6 +16,8 @@
         * [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
     * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
 * Layout
+    * UIManager
+    * Root
 * [Controller](https://github.com/LiruJ/GuiCookie/wiki/Controller)
     * [List of Default Controllers](https://github.com/LiruJ/GuiCookie/wiki/Controller#list-of-default-controllers)
 * [Component](https://github.com/LiruJ/GuiCookie/wiki/Component)
