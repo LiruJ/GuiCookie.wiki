@@ -1,4 +1,5 @@
 # Overview
+A controller is a base behaviour for an element and, as the name implies, acts as a controller to bring the behaviour of an element's components together.
 
 # List of Default Controllers
 * [Button](https://github.com/LiruJ/GuiCookie/wiki/Button)
