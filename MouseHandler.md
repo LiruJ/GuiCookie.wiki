@@ -26,6 +26,17 @@ Is true if the mouse is over the element and the right click button is pressed. 
 ## ClickType
 The type of click detection to use.
 
-[See the ClickType attribute](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler)
+[See the ClickType attribute](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler#clicktype)
 
 # Signals
+## MouseEntered
+Is fired when the mouse enters the element's bounds.
+
+## MouseLeft
+Is fired when the mouse leaves the element's bounds.
+
+## LeftClicked
+Is fired when the mouse is over the element and the left click button is released/pressed depending on the ClickType.
+
+## RightClicked
+Is fired when the mouse is over the element and the right click button is released/pressed depending on the ClickType.
