@@ -1,0 +1,23 @@
+# Overview
+A template allows for an element to be defined once and reused multiple times and in multiple layout sheets.
+
+# List of Default Templates
+* [Partition](https://github.com/LiruJ/GuiCookie/wiki/Partition)
+* Pane
+* Square
+* Button
+    * TextButton
+    * ImageButton
+* TextBox
+* TextLabel
+* ImageBox
+* ImageLabel
+* LabelIcon
+* SliderBar
+    * HorizontalSliderBar
+    * VerticalSliderBar
+* SliderHandle
+* ProgressBar
+* ScrollPane
+* Grid
+* CellGrid
