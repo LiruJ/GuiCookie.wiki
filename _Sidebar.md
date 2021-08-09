@@ -1,7 +1,7 @@
 * [Home](https://github.com/LiruJ/GuiCookie/wiki)
 * Getting Started
     * [Creating a Starting Stylesheet](https://github.com/LiruJ/GuiCookie/wiki/Creating-a-Starting-Stylesheet)
-    * Creating a Starting Layout Sheet
+    * [Creating a Starting Layout Sheet](https://github.com/LiruJ/GuiCookie/wiki/Creating-a-Starting-Layout-Sheet)
     * Running in MonoGame
 * XML Overview
     * [Resources](https://github.com/LiruJ/GuiCookie/wiki/Resources)
