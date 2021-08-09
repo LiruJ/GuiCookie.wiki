@@ -1,7 +1,7 @@
 # Overview
 
 # List of Default Controllers
-* Button
+* [Button](https://github.com/LiruJ/GuiCookie/wiki/Button)
     * ImageButton
     * TextButton
 * TextBox
