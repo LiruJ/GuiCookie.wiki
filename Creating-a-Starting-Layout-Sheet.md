@@ -1,0 +1,1 @@
+The layout sheet determines which elements go where and define the general structure of the UI.
