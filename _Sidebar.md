@@ -13,15 +13,8 @@
             * [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
         * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
     * Layout
-    * Controller
-        * Button
-            * ImageButton
-            * TextButton
-        * TextBox
-        * ImageBox
-        * SliderBar
-        * SliderHandle
-        * ProgressBar
+    * [Controller](https://github.com/LiruJ/GuiCookie/wiki/Controller)
+        * [List of Default Controllers](https://github.com/LiruJ/GuiCookie/wiki/Controller#list-of-default-controllers)
     * Component
         * Frame
         * TextBlock
