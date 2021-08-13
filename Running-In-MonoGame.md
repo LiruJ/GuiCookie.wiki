@@ -56,3 +56,4 @@ camera.End();
 And now if you build and run, you should see a text box in the top-left corner that says "Hello World!".
 
 # Next Steps
+Now that there's a GUI being drawn and updated, the next step is to add some form of interaction between the player and the code by [adding buttons](https://github.com/LiruJ/GuiCookie/wiki/Adding-Buttons).
