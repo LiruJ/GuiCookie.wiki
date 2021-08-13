@@ -79,4 +79,4 @@ If you run the project now, you should see the exact same thing as before, which
 Note that you do not have to override a template's children normally, the only reason it is needed here is due to the "Tag" attribute. This will be replaced in the next guide and CounterPanels will be created in a single line.
 
 # Next Steps
-Even though the CounterPanel now exists as a template, it is quite hard to re-use due to it needing to be tagged and linked up manually. In the next guide, you will [learn to make a controller class](https://github.com/LiruJ/GuiCookie/wiki/Custom-Controllers) that is created for each instance of a CounterPanel, which makes templates far more powerful.
+Even though the CounterPanel now exists as a template, it is quite hard to re-use due to it needing to be tagged and linked up manually. In the next guide, you will [learn to make a controller class](https://github.com/LiruJ/GuiCookie/wiki/Custom-Controllers-(and-Components)) that is created for each instance of a CounterPanel, which makes templates far more powerful.
