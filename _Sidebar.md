@@ -5,7 +5,7 @@
     * [Running in MonoGame](https://github.com/LiruJ/GuiCookie/wiki/Running-In-MonoGame)
     * [Adding Buttons](https://github.com/LiruJ/GuiCookie/wiki/Adding-Buttons)
 * Advanced Guides
-    * Custom Templates
+    * [Custom Templates](https://github.com/LiruJ/GuiCookie/wiki/Custom-Templates)
     * Custom Controllers and Components
     * Creating Elements at Runtime
 * [Resources](https://github.com/LiruJ/GuiCookie/wiki/Resources)
