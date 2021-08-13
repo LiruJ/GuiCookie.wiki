@@ -3,7 +3,7 @@
     * [Creating a Starting Stylesheet](https://github.com/LiruJ/GuiCookie/wiki/Creating-a-Starting-Stylesheet)
     * [Creating a Starting Layout Sheet](https://github.com/LiruJ/GuiCookie/wiki/Creating-a-Starting-Layout-Sheet)
     * [Running in MonoGame](https://github.com/LiruJ/GuiCookie/wiki/Running-In-MonoGame)
-    * Adding Buttons
+    * [Adding Buttons](https://github.com/LiruJ/GuiCookie/wiki/Adding-Buttons)
 * Advanced Guides
     * Custom Templates
     * Custom Controllers and Components
