@@ -20,6 +20,8 @@ This partition will act as a container for the buttons and the text box, so that
 ```
 By running the project, you should see a 128x32px text box that says "Hello World!".
 
+[[/images/SmallTextBoxExample.png|Small text box]]
+
 Now add two buttons to this partition. These buttons will eventually increment and decrement a number which will be displayed by the TextBox, so they will be placed under the text to the left and right.
 ```xml
 <Partition Size="128, 64">
@@ -29,6 +31,8 @@ Now add two buttons to this partition. These buttons will eventually increment a
 </Partition>
 ```
 By running the project, you should see the text box from before, but now with two buttons under it.
+
+[[/images/FirstValueExample.png|Text box with buttons]]
 
 It's a bit annoying having the buttons be in the corner of the screen. Let's quickly centre the whole partition to make things look neater. Add the Pivot and Position attributes to the Partition element.
 ```xml
@@ -102,6 +106,8 @@ public class TestRoot : Root
 }
 ```
 Now when you run the project, you should see the panel from before, but the text box should say "Value: 0", and clicking on the buttons should modify the counter.
+
+[[/images/ValueExample.png|Example]]
 
 # Adding a Button Style
 
