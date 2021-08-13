@@ -7,7 +7,6 @@ Add a new XML file to the "Gui" folder from the stylesheet guide and call it "La
 Add a new attribute to the main node called "Styles", this will define the path of every stylesheet that this layout uses. For now, just have "Gui\\\\Style", referring to the stylesheet created in the previous section.
 
 Add a "DefaultStyle" attribute with a "Default" value, this means that any element without a specified style will fall back to the style called "Default".
-
 ```xml
 <Main Styles="Gui\\Style" DefaultStyle="Default">
 
@@ -16,13 +15,11 @@ Add a "DefaultStyle" attribute with a "Default" value, this means that any eleme
 
 # Creating the First Element
 Nodes can now be added to the main node to add elements to the layout. For now, have a TextBox node with the following settings:
-
 ```xml
 <Main Styles="Gui\\Style" DefaultStyle="Default">
    <TextBox Size="15%, 10%" Text="Hello World!"/>
 </Main>
 ```
-
 See the [List of Default Templates](https://github.com/LiruJ/GuiCookie/wiki/Template#list-of-default-templates) to see the templates available by default.
 
 # Next Steps
