@@ -16,6 +16,7 @@
         * [Font](https://github.com/LiruJ/GuiCookie/wiki/Font)
         * [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
     * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
+        * [List of Default Style Variants](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant#list-of-default-style-variants)
 * Layout
     * UIManager
     * Root
