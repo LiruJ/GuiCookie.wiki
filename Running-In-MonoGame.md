@@ -8,7 +8,10 @@ Add a new class to your project, in this example it will be named "TestRoot". It
 ```csharp
 using GuiCookie;
 
-public class TestRoot : Root { }
+public class TestRoot : Root 
+{
+
+}
 ```
 
 Within your main Game1.cs class (or whatever you have renamed it), add three new variables:
