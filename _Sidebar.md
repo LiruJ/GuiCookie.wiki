@@ -6,7 +6,7 @@
     * [Adding Buttons](https://github.com/LiruJ/GuiCookie/wiki/Adding-Buttons)
 * Advanced Guides
     * [Custom Templates](https://github.com/LiruJ/GuiCookie/wiki/Custom-Templates)
-    * Custom Controllers and Components
+    * [Custom Controllers](https://github.com/LiruJ/GuiCookie/wiki/Custom-Controllers)
     * Creating Elements at Runtime
 * [Resources](https://github.com/LiruJ/GuiCookie/wiki/Resources)
 * Style
