@@ -10,3 +10,4 @@ A controller is a base behaviour for an element and, as the name implies, acts a
 * SliderBar
 * SliderHandle
 * ProgressBar
+* NumberCounter
