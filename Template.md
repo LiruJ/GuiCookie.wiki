@@ -13,13 +13,13 @@ A template allows for an element to be defined once and reused multiple times an
 * ImageBox
 * ImageLabel
 * LabelIcon
-* SliderBar
+* [SliderBar](https://github.com/LiruJ/GuiCookie/wiki/SliderBar)
     * HorizontalSliderBar
     * VerticalSliderBar
 * SliderHandle
-* ProgressBar
+* [ProgressBar]
 * ScrollPane
 * Grid
 * CellGrid
-* Panel
-* NumberCounter
+* [Panel](https://github.com/LiruJ/GuiCookie/wiki/Panel)
+* [NumberCounter](https://github.com/LiruJ/GuiCookie/wiki/NumberCounter)
