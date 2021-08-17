@@ -21,3 +21,5 @@ A template allows for an element to be defined once and reused multiple times an
 * ScrollPane
 * Grid
 * CellGrid
+* Panel
+* NumberCounter
