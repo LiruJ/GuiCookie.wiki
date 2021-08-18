@@ -7,7 +7,7 @@ A controller is a base behaviour for an element and, as the name implies, acts a
     * TextButton
 * TextBox
 * ImageBox
+* LabelledSlider
 * SliderBar
-* SliderHandle
 * ProgressBar
 * NumberCounter
