@@ -50,7 +50,7 @@ Sets the boolean that determines the draw order of the frame and the fill. If th
 
 # Properties
 ## MaximumValue, MinimumValue
-Gets or sets the respective value. Note that if the given MinimumValue is greater than the existing MaximumValue, or vice versa, no change will be made. If both values need to be set at the same time, use the [SetMinimumAndMaximum(float, float)](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar#setminimumandmaximum) function instead.
+Gets or sets the respective value. Note that if the given MinimumValue is greater than the existing MaximumValue, or vice versa, no change will be made. If both values need to be set at the same time, use the [SetMinimumAndMaximum(float, float)](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar#setminimumandmaximumfloat-float) function instead.
 
 ## Value
 Gets or sets the main value of the progress bar, clamping it between the minimum and maximum values.
