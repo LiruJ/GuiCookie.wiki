@@ -1,4 +1,7 @@
 # Overview
+```xml
+<NumberCounter/>
+```
 The NumberCounter template defines an increment and decrement button with a label in the middle, laid out vertically with the increment button on top and decrement button on the bottom.
 
 Its controller is [NumberCounter](https://github.com/LiruJ/GuiCookie/wiki/NumberCounter) and it defines the [DirectionalLayout](https://github.com/LiruJ/GuiCookie/wiki/DirectionalLayout) component.
