@@ -5,7 +5,7 @@ A template allows for an element to be defined once and reused multiple times an
 * [Partition](https://github.com/LiruJ/GuiCookie/wiki/Partition)
 * [Pane](https://github.com/LiruJ/GuiCookie/wiki/Pane)
 * [Square](https://github.com/LiruJ/GuiCookie/wiki/Square)
-* [Button](https://github.com/LiruJ/GuiCookie/wiki/Button)
+* [Button](https://github.com/LiruJ/GuiCookie/wiki/Button-Template)
     * TextButton
     * ImageButton
 * TextBox
@@ -13,11 +13,12 @@ A template allows for an element to be defined once and reused multiple times an
 * ImageBox
 * ImageLabel
 * LabelIcon
-* SliderBar
+* [SliderBar](https://github.com/LiruJ/GuiCookie/wiki/SliderBar)
     * HorizontalSliderBar
     * VerticalSliderBar
-* SliderHandle
-* ProgressBar
+* [ProgressBar](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar-Template)
 * ScrollPane
 * Grid
 * CellGrid
+* [Panel](https://github.com/LiruJ/GuiCookie/wiki/Panel)
+* [NumberCounter](https://github.com/LiruJ/GuiCookie/wiki/NumberCounter-Template)

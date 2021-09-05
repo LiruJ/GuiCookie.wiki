@@ -5,8 +5,8 @@
     * [Running in MonoGame](https://github.com/LiruJ/GuiCookie/wiki/Running-In-MonoGame)
     * [Adding Buttons](https://github.com/LiruJ/GuiCookie/wiki/Adding-Buttons)
 * Advanced Guides
-    * Custom Templates
-    * Custom Controllers and Components
+    * [Custom Templates](https://github.com/LiruJ/GuiCookie/wiki/Custom-Templates)
+    * [Custom Controllers (and Components)](https://github.com/LiruJ/GuiCookie/wiki/Custom-Controllers-(and-Components))
     * Creating Elements at Runtime
 * [Resources](https://github.com/LiruJ/GuiCookie/wiki/Resources)
 * Style
@@ -16,6 +16,7 @@
         * [Font](https://github.com/LiruJ/GuiCookie/wiki/Font)
         * [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
     * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
+        * [List of Default Style Variants](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant#list-of-default-style-variants)
 * Layout
     * UIManager
     * Root

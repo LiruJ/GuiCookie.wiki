@@ -14,7 +14,7 @@ If only one value is given, uses that value for every side.
 <Node Sides="2, 4"/>
 <Node Sides="0.5%, 5"/>
 ```
-If two values are given, uses the first for the left and right sides, and the second for the top and bottom sides, separated with the `,` character.
+If two values are given, uses the first for the top and bottom sides, and the second for the left and right sides, separated with the `,` character.
 
 ## Top, Bottom, and Horizontal
 ```xml

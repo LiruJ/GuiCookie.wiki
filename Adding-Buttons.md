@@ -110,5 +110,41 @@ Now when you run the project, you should see the panel from before, but the text
 [[/images/ValueExample.png|Example]]
 
 # Adding a Button Style
+While the buttons now work, they do not feel very interactive. This is because they do not react to the mouse hovering and clicking at all, they look and feel exactly like the text boxes. Luckily, GuiCookie has this interactivity built-in, there's just a bit of work required to use it. Open the Style.xml file from the first guide, and find the "Default" style.
+
+When the player hovers over the button, it should get lighter. There's no real way to make anything lighter than 100%, so the alternative is to darken the main colour first. Add a "Tint" attribute to the SliceFrame node and set the value to the "MainTint" colour defined in the first guide.
+```xml
+<Styles>
+    <Default>
+        <SliceFrame Image="Pane" NineSlice="Thirds" Colour="$MainColour" Tint="$MainTint">
+        <Font Font="Default" Colour="#BBB"/>
+    </Default>
+</Styles>
+```
+Now extra variants can be added. See the page on [style variants](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant) if you wish to know more, but for now it will be kept simple.
+
+Under the "Default" node, add three new nodes. Within these nodes, define a SliceFrame node with a "Tint" attribute. Set the values as so:
+```xml
+<Default>
+    <SliceFrame Image="Pane" NineSlice="Thirds" Colour="$MainColour" Tint="$MainTint">
+    <Font Font="Default" Colour="#BBB"/>
+
+    <Hovered>
+        <SliceFrame Tint="#FFF"/>
+    </Hovered>
+    <Clicked>
+        <SliceFrame Tint="$ClickedTint"/>
+    </Clicked>
+    <Disabled>
+        <SliceFrame Tint="$DisabledTint"/>
+    </Disabled>
+</Default>
+```
+Note that the hovered tint is just white, which means it will be the original colour (MainColour) when hovered. There's not really a need to have this be a pre-defined colour since it's just white.
+
+Also note that there's a variant for elements that are disabled. This will not be touched on in this guide, but will crop up again soon.
+
+And now if you run the project, the buttons will react to you hovering and clicking on them. This only effects buttons and anything else with a [mouse handler](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler), so the text box does not have this behaviour.
 
 # Next Steps
+With interaction out of the way, the next step is to [create a custom template](https://github.com/LiruJ/GuiCookie/wiki/Custom-Templates) for the button panel created in this guide so that it can easily be reused.
