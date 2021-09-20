@@ -33,4 +33,4 @@ Called once per frame, as long as the element is visible.
 * DirectionalLayout
 * Draggable
 * DropTarget
-* TitledPanel
+* [TitledPanel](https://github.com/LiruJ/GuiCookie/wiki/TitledPanel)
