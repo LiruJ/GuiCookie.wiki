@@ -3,6 +3,7 @@ A TitledPanel component can be added to a container element to automatically han
 
 # Element Properties
 In order of retrieval:
+
 ## TitleBar
 The TitleBar is an ITextable representing the title bar of the panel.
 
