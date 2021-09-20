@@ -10,4 +10,4 @@ A controller is a base behaviour for an element and, as the name implies, acts a
 * LabelledSlider
 * SliderBar
 * [ProgressBar](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar)
-* NumberCounter
+* [NumberCounter](https://github.com/LiruJ/GuiCookie/wiki/NumberCounter)
