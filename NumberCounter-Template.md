@@ -19,15 +19,3 @@ Its controller is [NumberCounter](https://github.com/LiruJ/GuiCookie/wiki/Number
 <NumberCounter Size="32"/>
 ```
 Simply adding the NumberCounter to a layout is enough for a basic counter.
-
-# Children
-A NumberCounter has three child elements that it looks for within OnFullSetup(), in order of definition within the template and using the names:
-
-## IncrementButton
-This is a [TextButton](https://github.com/LiruJ/GuiCookie/wiki/TextButton-Template) with the text "+", positioned at the very top and used to increment the value.
-
-## Label
-This is the [TextBox](https://github.com/LiruJ/GuiCookie/wiki/TextBox-Template) used to display the current value, positioned in the middle.
-
-## DecrementButton
-This is a [TextButton](https://github.com/LiruJ/GuiCookie/wiki/TextButton-Template) with the text "-", positioned at the very bottom and used to decrement the value.
