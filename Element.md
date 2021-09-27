@@ -77,10 +77,10 @@ If the given name is null or empty, an ArgumentException will be thrown.
 This function searches recursively breadth-first.
 
 ## GetChildByName\<T\>(string, bool)
-Calls the [GetChildByName](https://github.com/LiruJ/GuiCookie/wiki/_new#getchildbynamestring-bool) function, but casts the result to the given type T before returning.
+Calls the [GetChildByName](https://github.com/LiruJ/GuiCookie/wiki/Element#getchildbynamestring-bool) function, but casts the result to the given type T before returning.
 
 ## GetInterfacedChildByName\<T\>(string, bool)
-Calls the [GetChildByName](https://github.com/LiruJ/GuiCookie/wiki/_new#getchildbynamestring-bool) function and casts the result to the given T. Returns null if no child was found, or the given T was not an interface.
+Calls the [GetChildByName](https://github.com/LiruJ/GuiCookie/wiki/Element#getchildbynamestring-bool) function and casts the result to the given T. Returns null if no child was found, or the given T was not an interface.
 
 ## TryGetInterfacedChildByName\<T\>(string, out T, bool)
 Finds the first child element with the given name that implements the given type T and sets the out parameter to it. Returns true if the element was found; otherwise false.
@@ -89,7 +89,7 @@ Finds the first child element with the given name that implements the given type
 Finds and returns the child at the given index. This will throw an IndexOutOfRangeException if the index is out of range.
 
 ## GetChildByIndex\<T\>(int)
-Calls the [GetChildByIndex(int)](https://github.com/LiruJ/GuiCookie/wiki/_new#getchildbyindexint) function and returns the result cast to the given type T.
+Calls the [GetChildByIndex(int)](https://github.com/LiruJ/GuiCookie/wiki/Element#getchildbyindexint) function and returns the result cast to the given type T.
 
 ## AddChild(Element)
 Adds the given element as a child, returning true if the addition was a success; otherwise false.
