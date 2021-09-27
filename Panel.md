@@ -8,7 +8,7 @@ The size and position of the content area, as well as the size of the panel itse
 <Panel Components="Frame, TitledPanel"/>
 ```
 
-A panel simply defines the [TitledPanel](https://github.com/LiruJ/GuiCookie/wiki/TitledPanel) and [Frame](https://github.com/LiruJ/GuiCookie/wiki/Frame) components with no children.
+The Panel template simply defines the [TitledPanel](https://github.com/LiruJ/GuiCookie/wiki/TitledPanel) and [Frame](https://github.com/LiruJ/GuiCookie/wiki/Frame) components with no children.
 
 ## Usage
 ```xml
