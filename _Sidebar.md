@@ -12,9 +12,7 @@
 * Style
     * [Style Node](https://github.com/LiruJ/GuiCookie/wiki/Style-Node)
     * [Style Attribute](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute)
-        * [SliceFrame](https://github.com/LiruJ/GuiCookie/wiki/SliceFrame)
-        * [Font](https://github.com/LiruJ/GuiCookie/wiki/Font)
-        * [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
+        * [List of Default Style Attributes](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute#list-of-default-style-attributes)
     * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
         * [List of Default Style Variants](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant#list-of-default-style-variants)
 * Layout
