@@ -3,24 +3,28 @@ A ProgressBar handles updating the visuals of a [SliceFrame](https://github.com/
 
 # XML Attributes
 ## MinimumValue, MaximumValue
+_float, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
 ```xml
 <ProgressBar MinimumValue="-5.75" MaximumValue="6.25"/>
 ```
 Sets the minimum and maximum values of the progress bar. The minimum cannot be higher than the maximum, and they default to 0 and 1 respectively.
 
 ## Value
+_float, [OnFullSetup()](https://github.com/LiruJ/GuiCookie/wiki/Element#onfullsetup)_
 ```xml
 <ProgressBar Value="2.5"/>
 ```
 Sets the starting value of the progress bar to the given float value. This value is clamped between the minimum and maximum values and defaults to 0.
 
 ## DecimalDigits
+_int, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
 ```xml
 <ProgressBar DecimalDigits="0"/>
 ```
 Sets the number of decimal digits that the value is rounded to. This is an integer value that defaults to 10, setting it to 0 rounds the value to the nearest whole number.
 
 ## Direction
+_Direction, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
 ```xml
 <ProgressBar Direction="Horizontal"/>
 ```
@@ -31,18 +35,21 @@ Sets the direction of the progress bar between these two values:
 Defaulting to horizontal.
 
 ## FillColour, FillTint
+_Color?, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
 ```xml
 <ProgressBar FillColour="Green" FillTint="#CCC"/>
 ```
 Sets the [colour](https://github.com/LiruJ/GuiCookie/wiki/Colour) and tint of the progress bar's fill. This overrides the SliceFrame named "Fill" of the element's base style variant, creating it if it does not exist.
 
 ## FillPadding
+_[Sides](https://github.com/LiruJ/GuiCookie/wiki/Sides), [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
 ```xml
 <ProgressBar FillPadding="3, 5"/>
 ```
 Sets the [padding](https://github.com/LiruJ/GuiCookie/wiki/Sides) applied to the fill. This allows the fill to be properly resized within the element without affecting the main padding of the element.
 
 ## DrawBehind
+_bool, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
 ```xml
 <ProgressBar DrawBehind="true"/>
 ```
