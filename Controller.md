@@ -8,6 +8,6 @@ A controller is a base behaviour for an element and, as the name implies, acts a
 * TextBox
 * ImageBox
 * LabelledSlider
-* SliderBar
+* [SliderBar](https://github.com/LiruJ/GuiCookie/wiki/SliderBar)
 * [ProgressBar](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar)
 * [NumberCounter](https://github.com/LiruJ/GuiCookie/wiki/NumberCounter)
