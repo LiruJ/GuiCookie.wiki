@@ -19,7 +19,7 @@ This section should list every value that is read from the element's attributes,
 
 As well as this, a code example of the xml should be given with an example value, like so:
 ### ExampleAttribute
-_string, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
+_string_
 ```xml
 <ExampleElement ExampleAttribute="ExampleValue"/>
 ```
