@@ -31,7 +31,7 @@ _protected, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncrea
 Note that if a component is a property, it should still be listed in this section but not listed in the properties section.
 
 ## XML Attributes
-This section should list every value that is read from the element's attributes, with the function from which the attribute is retrieved being directly under the header, like as shown in the [Components section of this guide]().
+This section should list every value that is read from the element's attributes, with the function from which the attribute is retrieved being directly under the header, like as shown in the [Components section of this guide](https://github.com/LiruJ/GuiCookie/wiki/Controller-Wiki-Style-Guide#components).
 
 As well as this, a code example of the xml should be given with an example value, like so:
 ```xml
