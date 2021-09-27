@@ -34,6 +34,8 @@ Note that if a component is a property, it should still be listed in this sectio
 This section should list every value that is read from the element's attributes, with the function from which the attribute is retrieved being directly under the header, like as shown in the [Components section of this guide](https://github.com/LiruJ/GuiCookie/wiki/Controller-Wiki-Style-Guide#components). The type of the attribute should then come before the function, linking to the relevant page if it is a GuiCookie type.
 
 As well as this, a code example of the xml should be given with an example value, like so:
+### ExampleAttribute
+_string, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
 ```xml
 <ExampleElement ExampleAttribute="ExampleValue"/>
 ```
