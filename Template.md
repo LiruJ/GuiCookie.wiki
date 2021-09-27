@@ -13,7 +13,7 @@ A template allows for an element to be defined once and reused multiple times an
 * ImageBox
 * ImageLabel
 * LabelIcon
-* [SliderBar](https://github.com/LiruJ/GuiCookie/wiki/SliderBar)
+* [SliderBar](https://github.com/LiruJ/GuiCookie/wiki/SliderBar-Template)
     * HorizontalSliderBar
     * VerticalSliderBar
 * [ProgressBar](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar-Template)
