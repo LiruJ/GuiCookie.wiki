@@ -9,10 +9,15 @@ The layout of a template wiki page is as follows, in this order:
 * Attributes
 
 # Overview
+The overview section should explain what the template is and what it is used for. The user should be able to only read the overview for a given template and know if it suits their needs.
 
 ## Definition
+The definition should show the XML of the template's definition within GuiCookie's Templates.xml file. If the template has many variations then they should all be listed under the same XML code block.
+
+A brief listing of the components, children, and controllers involved should be under the code block, with links to any relevant pages.
 
 ## Usage
+The usage should show an example of the template as it would be used in a layout sheet. This section should show the user how they could include it in their layout with minimal effort so that they may test its behaviour. Any important behaviours or interactions can also be shown here, such as a [Panel's](https://github.com/LiruJ/GuiCookie/wiki/Panel) usage of its children.
 
 # Attributes
 This section should list every value that is read from the element's attributes, with the type of the attribute being immediately under each header in _italics_, linking to the relevant page if it is a GuiCookie type.
