@@ -15,12 +15,16 @@ _[Button](https://github.com/LiruJ/GuiCookie/wiki/Button), [OnFullSetup()](https
 This is used to increment the value.
 
 ## DecrementButton
-_[Button](https://github.com/LiruJ/GuiCookie/wiki/Button), [OnFullSetup()](https://github.com/LiruJ/GuiCookie/wiki/Element#onfullsetup), "DecrementButton"_ in the OnFullSetup function.
+_[Button](https://github.com/LiruJ/GuiCookie/wiki/Button), [OnFullSetup()](https://github.com/LiruJ/GuiCookie/wiki/Element#onfullsetup), "DecrementButton"_
+
+This is used to decrement the value.
 
 # Properties
 ## Value
+_int_
+
 Gets or sets the value of the counter, automatically updating the label.
 
 # Signals
 ## OnValueChanged
-Is fired when the value is changed. Note that the value has to actually change for this signal to fire
+Is fired when the value is changed. Note that the value has to actually change for this signal to fire.
