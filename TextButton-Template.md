@@ -5,7 +5,7 @@ A TextButton handles player clicks and also displays text.
 ```xml
 <TextButton Components="Frame, TextBlock, MouseHandler" Controller="TextButton"/>
 ```
-A TextButton defines a [Frame](https://github.com/LiruJ/GuiCookie/wiki/Frame), [TextBlock](), and [MouseHandler](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler) component with a [TextButton](https://github.com/LiruJ/GuiCookie/wiki/TextButton) controller.
+A TextButton defines a [Frame](https://github.com/LiruJ/GuiCookie/wiki/Frame), [TextBlock](https://github.com/LiruJ/GuiCookie/wiki/TextBlock), and [MouseHandler](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler) component with a [TextButton](https://github.com/LiruJ/GuiCookie/wiki/TextButton) controller.
 
 ## Usage
 ```xml
