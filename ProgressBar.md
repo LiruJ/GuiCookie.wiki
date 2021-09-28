@@ -44,4 +44,6 @@ Gets or sets the value that determines the draw order of the frame and fill.
 
 # Functions
 ## SetMinimumAndMaximum(float, float)
+_public, void_
+
 Sets both the minimum and maximum values to the given values at the same time, clamping the main value in the process. If the given minimum value is greater than the given maximum value, no changes are made.
