@@ -1,4 +1,5 @@
 # Overview
+The TextButton controller combines the functionality of the base [Button](https://github.com/LiruJ/GuiCookie/wiki/Button) class with the functionality of the [TextBlock](https://github.com/LiruJ/GuiCookie/wiki/TextBlock) component.
 
 # Components
 ## [TextBlock](https://github.com/LiruJ/GuiCookie/wiki/TextBlock)
