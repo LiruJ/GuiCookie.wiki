@@ -5,19 +5,17 @@ The NumberCounter controller binds together two buttons, a label, and stores an 
 In order of retrieval:
 
 ## Label
-This is an ITextable used to display the current value.
+_ITextable, [OnFullSetup()](https://github.com/LiruJ/GuiCookie/wiki/Element#onfullsetup), "Label"_
 
-This is found as an immediate child of the NumberCounter's element with the name "Label" in the OnFullSetup function.
+This is used to display the current value.
 
 ## IncrementButton
-This is a [Button](https://github.com/LiruJ/GuiCookie/wiki/Button) used to increment the value.
+_[Button](https://github.com/LiruJ/GuiCookie/wiki/Button), [OnFullSetup()](https://github.com/LiruJ/GuiCookie/wiki/Element#onfullsetup), "IncrementButton"_
 
-This is found as an immediate child of the NumberCounter's element with the name "IncrementButton" in the OnFullSetup function.
+This is used to increment the value.
 
 ## DecrementButton
-This is a [Button](https://github.com/LiruJ/GuiCookie/wiki/Button) used to decrement the value.
-
-This is found as an immediate child of the NumberCounter's element with the name "DecrementButton" in the OnFullSetup function.
+_[Button](https://github.com/LiruJ/GuiCookie/wiki/Button), [OnFullSetup()](https://github.com/LiruJ/GuiCookie/wiki/Element#onfullsetup), "DecrementButton"_ in the OnFullSetup function.
 
 # Properties
 ## Value
