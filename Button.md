@@ -5,7 +5,7 @@ The Button controller is the base class for elements that should act as a button
 ## [MouseHandler](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler)
 _protected, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
 
-This is used to handle mouse functionality with the button.
+This is used to handle mouse functionality with the button, and will throw an exception if not found.
 
 # Signals
 ## LeftClicked
