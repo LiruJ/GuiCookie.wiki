@@ -38,4 +38,5 @@ The basic SliderBar template can be used as-is, although the handle will need to
 ```
 The directional SliderBar templates can be used as-is, the handle is automatically sized to 10% of the width or height of the bar.
 
-See the [ProgressBar controller](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar) and [SliderBar controller](https://github.com/LiruJ/GuiCookie/wiki/SliderBar) pages to see all accepted attributes.
+# Attributes
+As the [SliderBar controller](https://github.com/LiruJ/GuiCookie/wiki/SliderBar) extends the [ProgressBar controller](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar), all attributes from the latter are used, and the SliderBar itself has no attributes.
