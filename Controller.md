@@ -5,8 +5,8 @@ See the base [Element](https://github.com/LiruJ/GuiCookie/wiki/Element) controll
 
 # List of Default Controllers
 * [Button](https://github.com/LiruJ/GuiCookie/wiki/Button)
-    * ImageButton
-    * TextButton
+    * [TextButton](https://github.com/LiruJ/GuiCookie/wiki/TextButton)
+    * [ImageButton](https://github.com/LiruJ/GuiCookie/wiki/ImageButton)
 * TextBox
 * ImageBox
 * LabelledSlider
