@@ -9,7 +9,7 @@ See the base [Element](https://github.com/LiruJ/GuiCookie/wiki/Element) controll
     * [ImageButton](https://github.com/LiruJ/GuiCookie/wiki/ImageButton)
 * TextBox
 * ImageBox
-* LabelledSlider
+* [LabelledSlider](https://github.com/LiruJ/GuiCookie/wiki/LabelledSlider)
 * [SliderBar](https://github.com/LiruJ/GuiCookie/wiki/SliderBar)
 * [ProgressBar](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar)
 * [NumberCounter](https://github.com/LiruJ/GuiCookie/wiki/NumberCounter)
