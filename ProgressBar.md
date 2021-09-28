@@ -43,6 +43,16 @@ _bool, [OnCreated()](https://github.com/LiruJ/GuiCookie/wiki/Element#oncreated)_
 Gets or sets the value that determines the draw order of the frame and fill.
 
 # Functions
+## onValueRecalculated(float)
+_protected, virtual, void_
+
+This is called immediately after the value is changed and clamped between the minimum and maximum values, with the previous value being passed as an argument. This can be used to define custom behaviour when handling the changed values, and is used by the [SliderBar controller](https://github.com/LiruJ/GuiCookie/wiki/SliderBar) to reposition the handle.
+
+## drawFill(IGuiCamera)
+_protected, virtual, void_
+
+This is called when the fill should be drawn, taking [DrawFillBehind](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar#drawfillbehind) into account. By default, this draws the fill to represent the progress. Overriding this function allows for custom fill behaviour, for example; the [SliderBar controller](https://github.com/LiruJ/GuiCookie/wiki/SliderBar) overrides this function to draw the fill so that the end is hidden by the handle.
+
 ## SetMinimumAndMaximum(float, float)
 _public, void_
 
