@@ -25,3 +25,4 @@
 * [Template](https://github.com/LiruJ/GuiCookie/wiki/Template)
     * [List of Default Templates](https://github.com/LiruJ/GuiCookie/wiki/Template#list-of-default-templates)
 * [Data Attributes](https://github.com/LiruJ/GuiCookie/wiki/Data-Attributes)
+    * [AttributeCollection](https://github.com/LiruJ/GuiCookie/wiki/AttributeCollection)
