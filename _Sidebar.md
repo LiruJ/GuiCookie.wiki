@@ -24,12 +24,4 @@
     * [List of Default Components](https://github.com/LiruJ/GuiCookie/wiki/Component#list-of-default-components)
 * [Template](https://github.com/LiruJ/GuiCookie/wiki/Template)
     * [List of Default Templates](https://github.com/LiruJ/GuiCookie/wiki/Template#list-of-default-templates)
-* Data Attributes
-    * [Point](https://github.com/LiruJ/GuiCookie/wiki/Point)
-    * [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
-    * [Relative](https://github.com/LiruJ/GuiCookie/wiki/Relative)
-    * [Space](https://github.com/LiruJ/GuiCookie/wiki/Space)
-    * [Sides](https://github.com/LiruJ/GuiCookie/wiki/Sides)
-    * [Bounds](https://github.com/LiruJ/GuiCookie/wiki/Bounds)
-    * [Colour](https://github.com/LiruJ/GuiCookie/wiki/Colour)
-    * [NineSlice](https://github.com/LiruJ/GuiCookie/wiki/NineSlice)
+* [Data Attributes](https://github.com/LiruJ/GuiCookie/wiki/Data-Attributes)
