@@ -23,10 +23,12 @@ The usage should show an example of the template as it would be used in a layout
 This section should list every value that is read from the element's attributes, with the type of the attribute being immediately under each header in _italics_, linking to the relevant page if it is a GuiCookie type.
 
 As well as this, a code example of the xml should be given with an example value, like so:
-### ExampleAttribute
+## ExampleAttribute
 _string_
 ```xml
 <ExampleElement ExampleAttribute="ExampleValue"/>
 ```
+
+***
 
 Like attributes may be grouped together if they are used in roughly the same way, an example of this can be seen in the [minimum and maximum values for SliderBars](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar#minimumvalue-maximumvalue).
