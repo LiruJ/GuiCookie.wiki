@@ -3,7 +3,7 @@ A MouseHandler component handles the mouse clicking and hovering over the elemen
 
 # XML Attributes
 ## ClickType
-Sets the ClickType of the MouseHandler between these two values:
+Sets the [ClickType](https://github.com/LiruJ/GuiCookie/wiki/Data-Attributes#clicktype) of the MouseHandler between these two values:
 * OnMouseDown. The click events are invoked on the mouse button down.
 * OnMouseUp. The click events are invoked on the mouse button up, as long as the mouse is still hovered over the element.
 
@@ -25,8 +25,6 @@ Is true if the mouse is over the element and the right click button is pressed. 
 
 ## ClickType
 The type of click detection to use.
-
-[See the ClickType attribute](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler#clicktype)
 
 # Signals
 ## MouseEntered
