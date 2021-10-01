@@ -1,6 +1,20 @@
 # Overview
 An element may have multiple components to determine its behaviour. Components ensure that the design of elements is as modular as possible, and that behaviours can be reused across many elements.
 
+Any class that extends Component can add the following as arguments to its constructor and GuiCookie will handle finding the relevant object:
+* GraphicsDevice
+* ContentManager
+* GameWindow
+* InputManager
+* DragAndDropManager
+* TemplateManager
+* ResourceManager
+* StyleManager
+* ComponentManager
+* ElementManager
+* Anything passed into the [UIManager's CreateUIRoot function](https://github.com/LiruJ/GuiCookie/wiki/UIManager#createuiroottstring-params-object) when the layout was created
+* Anything passed into the ElementManager's CreateElement functions when the element was created
+
 See the [List of Default Components](https://github.com/LiruJ/GuiCookie/wiki/DefaultLists#list-of-default-components) to see all default components available in GuiCookie.
 
 # Properties

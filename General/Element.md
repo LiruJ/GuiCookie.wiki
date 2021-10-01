@@ -3,6 +3,20 @@ A controller is a base behaviour for an element and, as the name implies, acts a
 
 The Element class is the default controller for every element within GuiCookie. If a controller is not specified for an element, this class will be used.
 
+Any class that extends Element can add the following as arguments to its constructor and GuiCookie will handle finding the relevant object:
+* GraphicsDevice
+* ContentManager
+* GameWindow
+* InputManager
+* DragAndDropManager
+* TemplateManager
+* ResourceManager
+* StyleManager
+* ComponentManager
+* ElementManager
+* Anything passed into the [UIManager's CreateUIRoot function](https://github.com/LiruJ/GuiCookie/wiki/UIManager#createuiroottstring-params-object) when the layout was created
+* Anything passed into the ElementManager's CreateElement functions when the element was created
+
 See the [List of Default Controllers](https://github.com/LiruJ/GuiCookie/wiki/DefaultLists#list-of-default-controllers) to see all default controllers available in GuiCookie.
 
 This class is quite large, so this page is still a work in progress.
