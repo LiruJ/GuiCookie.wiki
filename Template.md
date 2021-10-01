@@ -9,7 +9,7 @@ A template allows for an element to be defined once and reused multiple times an
     * [TextButton](https://github.com/LiruJ/GuiCookie/wiki/TextButton-Template)
     * [ImageButton](https://github.com/LiruJ/GuiCookie/wiki/ImageButton-Template)
 * [TextBox](https://github.com/LiruJ/GuiCookie/wiki/TextBox-Template)
-* [TextLabel](https://github.com/LiruJ/GuiCookie/wiki/TextLabel-Template)
+    * [TextLabel](https://github.com/LiruJ/GuiCookie/wiki/TextBox-Template#textlabel)
 * [ImageBox](https://github.com/LiruJ/GuiCookie/wiki/ImageBox-Template)
 * [ImageLabel](https://github.com/LiruJ/GuiCookie/wiki/ImageLabel-Template)
 * [LabelIcon](https://github.com/LiruJ/GuiCookie/wiki/LabelIcon-Template)
