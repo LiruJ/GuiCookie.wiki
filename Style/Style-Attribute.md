@@ -6,7 +6,5 @@ Every style attribute has an optional Name parameter which allows for multiple o
     <SliceFrame/>
     <SliceFrame Name="InnerArea"/>
 ```
-# List of Default Style Attributes
-* [SliceFrame](https://github.com/LiruJ/GuiCookie/wiki/SliceFrame)
-* [Font](https://github.com/LiruJ/GuiCookie/wiki/Font)
-* [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
+
+See the [List of Default Style Attributes](https://github.com/LiruJ/GuiCookie/wiki/DefaultLists#list-of-default-style-attributes) to see all default style attributes available in GuiCookie.

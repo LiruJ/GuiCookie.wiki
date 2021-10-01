@@ -4,7 +4,7 @@ Now with the XML set up, it is time to actually get something displaying on scre
 This section assumes you have completed the last two steps within a MonoGame project, and have the latest version of GuiCookie set up via NuGet.
 
 # Creating the UI
-Add a new class to your project, in this example it will be named "TestRoot". It should implement the "Root" class, and for now is left empty. It should look like this:
+Add a new class to your project, in this example it will be named "TestRoot". It should implement the "[Root](https://github.com/LiruJ/GuiCookie/wiki/Root)" class, and for now is left empty. It should look like this:
 ```csharp
 using GuiCookie;
 
@@ -25,7 +25,7 @@ private GuiCamera camera;
 
 Now within the LoadContent() function, these variables can be safely set up.
 
-The UI manager allows roots to be easily created without needing to supply every single dependency, it takes a Game object in its constructor.
+The [UIManager](https://github.com/LiruJ/GuiCookie/wiki/UIManager) allows roots to be easily created without needing to supply every single dependency, it takes a Game object in its constructor.
 ```csharp
 uiManager = new UIManager(this);
 ```

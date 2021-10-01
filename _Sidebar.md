@@ -8,21 +8,17 @@
     * [Custom Templates](https://github.com/LiruJ/GuiCookie/wiki/Custom-Templates)
     * [Custom Controllers (and Components)](https://github.com/LiruJ/GuiCookie/wiki/Custom-Controllers-(and-Components))
     * Creating Elements at Runtime
-* [Resources](https://github.com/LiruJ/GuiCookie/wiki/Resources)
+* [List of GuiCookie Defaults](https://github.com/LiruJ/GuiCookie/wiki/DefaultLists)
 * Style
+    * [Resources](https://github.com/LiruJ/GuiCookie/wiki/Resources)
     * [Style Node](https://github.com/LiruJ/GuiCookie/wiki/Style-Node)
     * [Style Attribute](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute)
-        * [List of Default Style Attributes](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute#list-of-default-style-attributes)
     * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
-        * [List of Default Style Variants](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant#list-of-default-style-variants)
-* Layout
-    * UIManager
+* General
+    * [UIManager](https://github.com/LiruJ/GuiCookie/wiki/UIManager)
     * Root
-* [Controller](https://github.com/LiruJ/GuiCookie/wiki/Controller)
-    * [List of Default Controllers](https://github.com/LiruJ/GuiCookie/wiki/Controller#list-of-default-controllers)
-* [Component](https://github.com/LiruJ/GuiCookie/wiki/Component)
-    * [List of Default Components](https://github.com/LiruJ/GuiCookie/wiki/Component#list-of-default-components)
-* [Template](https://github.com/LiruJ/GuiCookie/wiki/Template)
-    * [List of Default Templates](https://github.com/LiruJ/GuiCookie/wiki/Template#list-of-default-templates)
+    * [Element](https://github.com/LiruJ/GuiCookie/wiki/Element)
+    * [Component](https://github.com/LiruJ/GuiCookie/wiki/Component)
+    * [Template](https://github.com/LiruJ/GuiCookie/wiki/Template)
 * [Data Attributes](https://github.com/LiruJ/GuiCookie/wiki/Data-Attributes)
     * [AttributeCollection](https://github.com/LiruJ/GuiCookie/wiki/AttributeCollection)
