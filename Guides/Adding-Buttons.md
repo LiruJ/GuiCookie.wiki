@@ -144,7 +144,7 @@ Note that the hovered tint is just white, which means it will be the original co
 
 Also note that there's a variant for elements that are disabled. This will not be touched on in this guide, but will crop up again soon.
 
-And now if you run the project, the buttons will react to you hovering and clicking on them. This only effects buttons and anything else with a [mouse handler](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler), so the text box does not have this behaviour.
+And now if you run the project, the buttons will react to you hovering and clicking on them. This only affects buttons and anything else with a [mouse handler](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler), so the text box does not have this behaviour.
 
 # Next Steps
 With interaction out of the way, the next step is to [create a custom template](https://github.com/LiruJ/GuiCookie/wiki/Custom-Templates) for the button panel created in this guide so that it can easily be reused.
