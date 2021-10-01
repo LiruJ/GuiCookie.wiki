@@ -20,7 +20,7 @@ Nodes can now be added to the main node to add elements to the layout. For now, 
    <TextBox Size="15%, 10%" Text="Hello World!"/>
 </Main>
 ```
-See the [List of Default Templates](https://github.com/LiruJ/GuiCookie/wiki/Template#list-of-default-templates) to see the templates available by default.
+See the [List of Default Templates](https://github.com/LiruJ/GuiCookie/wiki/DefaultLists#list-of-default-templates) to see the templates available by default.
 
 # Next Steps
 Now that the layout has been made, the next step is [creating and running the UI in MonoGame](https://github.com/LiruJ/GuiCookie/wiki/Running-In-MonoGame).
