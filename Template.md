@@ -8,17 +8,14 @@ A template allows for an element to be defined once and reused multiple times an
 * [Button](https://github.com/LiruJ/GuiCookie/wiki/Button-Template)
     * [TextButton](https://github.com/LiruJ/GuiCookie/wiki/TextButton-Template)
     * [ImageButton](https://github.com/LiruJ/GuiCookie/wiki/ImageButton-Template)
-* TextBox
-* TextLabel
-* ImageBox
-* ImageLabel
-* LabelIcon
+* [TextBox](https://github.com/LiruJ/GuiCookie/wiki/TextBox-Template)
+* [TextLabel](https://github.com/LiruJ/GuiCookie/wiki/TextLabel-Template)
+* [ImageBox](https://github.com/LiruJ/GuiCookie/wiki/ImageBox-Template)
+* [ImageLabel](https://github.com/LiruJ/GuiCookie/wiki/ImageLabel-Template)
+* [LabelIcon](https://github.com/LiruJ/GuiCookie/wiki/LabelIcon-Template)
 * [SliderBar](https://github.com/LiruJ/GuiCookie/wiki/SliderBar-Template)
-    * HorizontalSliderBar
-    * VerticalSliderBar
+    * [HorizontalSliderBar](https://github.com/LiruJ/GuiCookie/wiki/SliderBar-Template#usage)
+    * [VerticalSliderBar](https://github.com/LiruJ/GuiCookie/wiki/SliderBar-Template#usage)
 * [ProgressBar](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar-Template)
-* ScrollPane
-* Grid
-* CellGrid
 * [Panel](https://github.com/LiruJ/GuiCookie/wiki/Panel)
 * [NumberCounter](https://github.com/LiruJ/GuiCookie/wiki/NumberCounter-Template)
