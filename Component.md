@@ -24,7 +24,7 @@ Called every update cycle, even if the element is disabled.
 Called once per frame, as long as the element is visible.
 
 # List of Default Components
-* Frame
+* [Frame](https://github.com/LiruJ/GuiCookie/wiki/Frame)
 * TextBlock
 * ImageBlock
 * [MouseHandler](https://github.com/LiruJ/GuiCookie/wiki/MouseHandler)
@@ -33,3 +33,4 @@ Called once per frame, as long as the element is visible.
 * DirectionalLayout
 * Draggable
 * DropTarget
+* [TitledPanel](https://github.com/LiruJ/GuiCookie/wiki/TitledPanel)

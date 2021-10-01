@@ -12,9 +12,7 @@
 * Style
     * [Style Node](https://github.com/LiruJ/GuiCookie/wiki/Style-Node)
     * [Style Attribute](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute)
-        * [SliceFrame](https://github.com/LiruJ/GuiCookie/wiki/SliceFrame)
-        * [Font](https://github.com/LiruJ/GuiCookie/wiki/Font)
-        * [Content](https://github.com/LiruJ/GuiCookie/wiki/Content)
+        * [List of Default Style Attributes](https://github.com/LiruJ/GuiCookie/wiki/Style-Attribute#list-of-default-style-attributes)
     * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
         * [List of Default Style Variants](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant#list-of-default-style-variants)
 * Layout
@@ -26,12 +24,5 @@
     * [List of Default Components](https://github.com/LiruJ/GuiCookie/wiki/Component#list-of-default-components)
 * [Template](https://github.com/LiruJ/GuiCookie/wiki/Template)
     * [List of Default Templates](https://github.com/LiruJ/GuiCookie/wiki/Template#list-of-default-templates)
-* Data Attributes
-    * [Point](https://github.com/LiruJ/GuiCookie/wiki/Point)
-    * [Vector2](https://github.com/LiruJ/GuiCookie/wiki/Vector2)
-    * [Relative](https://github.com/LiruJ/GuiCookie/wiki/Relative)
-    * [Space](https://github.com/LiruJ/GuiCookie/wiki/Space)
-    * [Sides](https://github.com/LiruJ/GuiCookie/wiki/Sides)
-    * [Bounds](https://github.com/LiruJ/GuiCookie/wiki/Bounds)
-    * [Colour](https://github.com/LiruJ/GuiCookie/wiki/Colour)
-    * [NineSlice](https://github.com/LiruJ/GuiCookie/wiki/NineSlice)
+* [Data Attributes](https://github.com/LiruJ/GuiCookie/wiki/Data-Attributes)
+    * [AttributeCollection](https://github.com/LiruJ/GuiCookie/wiki/AttributeCollection)
