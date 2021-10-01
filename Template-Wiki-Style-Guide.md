@@ -31,4 +31,4 @@ _string_
 
 ***
 
-Like attributes may be grouped together if they are used in roughly the same way, an example of this can be seen in the [minimum and maximum values for SliderBars](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar#minimumvalue-maximumvalue).
+Like attributes may be grouped together if they are used in roughly the same way, an example of this can be seen in the [minimum and maximum values for ProgressBars](https://github.com/LiruJ/GuiCookie/wiki/ProgressBar-Template#minimumvalue-maximumvalue).
