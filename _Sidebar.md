@@ -16,7 +16,7 @@
     * [Style Variant](https://github.com/LiruJ/GuiCookie/wiki/Style-Variant)
 * General
     * [UIManager](https://github.com/LiruJ/GuiCookie/wiki/UIManager)
-    * Root
+    * [Root](https://github.com/LiruJ/GuiCookie/wiki/Root)
     * [Element](https://github.com/LiruJ/GuiCookie/wiki/Element)
     * [Component](https://github.com/LiruJ/GuiCookie/wiki/Component)
     * [Template](https://github.com/LiruJ/GuiCookie/wiki/Template)
