@@ -126,7 +126,7 @@ Now extra variants can be added. See the page on [style variants](https://github
 Under the "Default" node, add three new nodes. Within these nodes, define a SliceFrame node with a "Tint" attribute. Set the values as so:
 ```xml
 <Default>
-    <SliceFrame Image="Pane" NineSlice="Thirds" Colour="$MainColour" Tint="$MainTint">
+    <SliceFrame Image="Pane" NineSlice="Thirds" Colour="$MainColour" Tint="$MainTint"/>
     <Font Font="Default" Colour="#BBB"/>
 
     <Hovered>

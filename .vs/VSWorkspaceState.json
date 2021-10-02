@@ -1,8 +1,12 @@
 {
   "ExpandedNodes": [
     "",
-    "\\images"
+    "\\Components",
+    "\\Controllers",
+    "\\Data-Attributes",
+    "\\General",
+    "\\Guides"
   ],
-  "SelectedNode": "\\images",
+  "SelectedNode": "\\Data-Attributes\\AttributeCollection.md",
   "PreviewInSolutionExplorer": false
 }

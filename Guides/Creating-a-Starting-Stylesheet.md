@@ -59,7 +59,7 @@ See the [Style Node](https://github.com/LiruJ/GuiCookie/wiki/Style-Node) page fo
 ```xml
 <Styles>
     <Default>
-        <SliceFrame Image="Pane" NineSlice="Thirds" Colour="$MainColour">
+        <SliceFrame Image="Pane" NineSlice="Thirds" Colour="$MainColour"/>
         <Font Font="Default" Colour="#BBB"/>
     </Default>
 </Styles>
