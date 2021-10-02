@@ -116,7 +116,7 @@ When the player hovers over the button, it should get lighter. There's no real w
 ```xml
 <Styles>
     <Default>
-        <SliceFrame Image="Pane" NineSlice="Thirds" Colour="$MainColour" Tint="$MainTint">
+        <SliceFrame Image="Pane" NineSlice="Thirds" Colour="$MainColour" Tint="$MainTint"/>
         <Font Font="Default" Colour="#BBB"/>
     </Default>
 </Styles>
