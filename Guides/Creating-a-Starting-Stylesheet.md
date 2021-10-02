@@ -46,7 +46,7 @@ For this example, the image is 96x96 pixels large, split into a 2x2 tile grid. D
             <Button/>
             <Pane/>
             <Inlay/>
-        <MainMenu/>
+        </MainMenu>
     </Images>
 </Resources>
 ```
